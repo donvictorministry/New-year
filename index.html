@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<!-- (c) 2027 Rev. Don Victor, Ph.D. All Rights Reserved. Copying or cloning without written permission is prohibited. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0b2b">
+<title>Happy New Year 2027 from Rev. Dr. Don Victor, Ph.D.</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Happy New Year 2027 from Rev. Don Victor, Ph.D.">
+<meta property="og:description" content="My testimony of grace, growth and gratitude. Tap to read.">
+<!-- SWAP: your hosted photo link for the WhatsApp and Facebook preview -->
+<meta property="og:image" content="PASTE_OG_IMAGE_URL_HERE">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100dvw;overflow-x:hidden;background:#0b0b2b}
+body{font:24px/1.6 Roboto,system-ui,sans-serif;color:#fff;text-align:center}
+button{font:inherit;font-weight:800;border:0;border-radius:999px;min-height:62px;cursor:pointer}
+.gold{background:linear-gradient(90deg,#ffd76a,#ffb11f);color:#1c1200;width:100%;font-size:24px;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.04)}}
+canvas{position:fixed;inset:0;width:100dvw;height:100dvh;pointer-events:none;z-index:3}
+#cover{height:100dvh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:space-evenly;padding:14px;background:radial-gradient(circle at 50% 30%,#3b2a8c,#0b0b2b 70%)}
+.stage{position:relative;width:236px;height:236px;flex:none;animation:arrive 2.4s cubic-bezier(.2,.8,.2,1) both}
+@keyframes arrive{from{transform:scale(2.2);opacity:0;filter:blur(14px)}}
+.rays{position:absolute;inset:-60px;border-radius:50%;background:repeating-conic-gradient(rgba(255,215,106,.35) 0 7deg,transparent 7deg 24deg);-webkit-mask:radial-gradient(circle,#000 35%,transparent 70%);mask:radial-gradient(circle,#000 35%,transparent 70%);animation:spin 22s linear infinite}
+.gear{position:absolute;inset:0;animation:spin 16s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.face{position:absolute;left:28px;top:28px;width:180px;height:180px;border-radius:50%;overflow:hidden;background:#1a1a55}
+.face img{width:180px;height:180px;object-fit:cover;animation:zoom 9s ease-in-out infinite alternate}
+@keyframes zoom{to{transform:scale(1.18)}}
+.face::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-100%);animation:sweep 3.5s ease-in-out infinite}
+@keyframes sweep{60%,100%{transform:translateX(100%)}}
+.name{white-space:nowrap;font-size:clamp(19px,6vw,28px);font-weight:800;padding:0 2vw}
+.big{display:block;width:100%;max-height:70px;flex:none}
+.big text{fill:#ffd76a;font:700 40px Georgia,serif}
+.year{font:900 64px/1 Georgia,serif;letter-spacing:6px}
+#cover>*{position:relative;z-index:4}
+.ch h2{font:700 29px/1.3 Georgia,serif;color:#3b2a8c;margin-bottom:16px}
+.plain{background:#2c2c6e;color:#fff;width:100%}
+.amen{background:#146c37;color:#fff;width:100%}
+.amen{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 14px;line-height:1.25}
+.amen svg{width:40px;height:40px;flex:none;border-radius:9px}
+.credit{border:3px solid #ffd76a;border-radius:18px;padding:18px 8px;background:#14143f}
+.credit .name,.credit b{color:#ffd76a}
+.credit{font-size:21px}
+.credit .name{font-size:clamp(19px,5.5vw,25px)}
+body{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+.arrows{position:fixed;right:10px;bottom:calc(env(safe-area-inset-bottom) + 14px);z-index:5;display:flex;flex-direction:column;gap:10px}
+.arrows button{width:60px;height:60px;display:grid;place-items:center;background:#ffd76a;border:3px solid #14143f}
+.arrows svg{width:30px;height:30px;fill:none;stroke:#14143f;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+#reader{display:none;padding-bottom:160px}
+.bar{position:sticky;top:0;z-index:4;display:flex;gap:10px;align-items:center;padding:8px 12px;background:#14143f}
+.bar button{min-height:52px;padding:0 20px;background:#2c2c6e;color:#fff}
+.bar strong{flex:1}
+#sound svg{display:block;width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+#prog{position:absolute;left:0;bottom:0;height:5px;width:0;background:#ffd76a;transition:width .6s}
+h1{font:700 30px/1.35 Georgia,serif;color:#ffd76a;padding:26px 16px 6px}
+.ch{margin:18px 10px;padding:24px 16px;min-height:68dvh;border-radius:28px 8px;background:#fffaf0;color:#1d1a33;text-align:left;border-top:8px solid #ffb11f;animation:open 1s ease both}
+@keyframes open{from{opacity:0;transform:translateY(80px) scale(.9)}}
+.ch small{display:block;font-size:20px;font-weight:800;color:#6a3fc4;margin-bottom:10px}
+.ch p{margin-bottom:16px}
+.ch .name{text-align:center;color:#3b2a8c}
+.ch .mid{text-align:center;font-weight:700}
+#cue{padding:16px;color:#ffd76a;font-weight:800;animation:pulse 1.4s infinite}
+#end{display:none;padding:20px 14px;flex-direction:column;gap:18px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<main id="cover">
+  <div class="stage">
+    <div class="rays"></div>
+    <svg class="gear" viewBox="0 0 236 236" fill="none" stroke="#ffd76a" aria-hidden="true"><circle cx="118" cy="118" r="106" stroke-width="16" stroke-dasharray="14 13.75"/><circle cx="118" cy="118" r="96" stroke-width="10"/></svg>
+    <!-- SWAP: paste your hosted photo link here (only here) -->
+        <div class="face"><img src="PASTE_PHOTO_URL_HERE" alt="Rev. Don Victor, Ph.D."></div>
+  </div>
+  <p class="name">Rev. Don Victor, Ph.D.</p>
+  <p class="dear"></p>
+  <svg class="big" viewBox="0 0 360 56" role="img" aria-label="Happy New Year"><text x="180" y="42" text-anchor="middle" textLength="330" lengthAdjust="spacingAndGlyphs">Happy New Year</text></svg>
+  <p class="year">2027</p>
+  <button class="gold" id="openBtn" type="button">Open My New Year Message</button>
+</main>
+
+<section id="reader">
+  <header class="bar">
+    <button type="button" id="back">Back</button><strong>2027</strong><button type="button" id="sound" aria-label="Turn music off"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/><path id="slash" d="M3 3l18 18" style="display:none"/></svg></button>
+    <div id="prog"></div>
+  </header>
+  <h1>2026: MY TESTIMONY OF GRACE, GROWTH AND GRATITUDE</h1>
+  <p class="dear"></p>
+  <nav class="arrows"><button type="button" id="up" aria-label="Previous card"><svg viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button><button type="button" id="down" aria-label="Next card"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></button></nav>
+  <div id="chapters"></div>
+  <p id="cue">Scroll up to keep reading</p>
+  <div id="end">
+    <svg class="big" viewBox="0 0 360 56" role="img" aria-label="Happy New Year"><text x="180" y="42" text-anchor="middle" textLength="330" lengthAdjust="spacingAndGlyphs">Happy New Year</text></svg>
+   <button class="amen" id="amen" type="button"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#25D366"/><path d="M32.4 13C21.7 13 13 21.6 13 32.2c0 3.5 1 6.9 2.7 9.9L13 51l9.2-2.4c2.9 1.6 6.5 2.6 10.2 2.6 10.7 0 19.4-8.6 19.4-19.2S43.1 13 32.4 13z" fill="none" stroke="#fff" stroke-width="4.4" stroke-linejoin="round"/><path d="M26 23h7.2c3.2 0 5.4 1.7 5.4 4.4 0 1.8-1 3.2-2.6 3.8 2 .5 3.3 2.1 3.3 4.3 0 3-2.4 4.9-6 4.9H26V23zm4.1 6.9h2.7c1.4 0 2.2-.7 2.2-1.8s-.8-1.8-2.2-1.8h-2.7v3.6zm0 7.2h3.1c1.6 0 2.5-.8 2.5-2s-.9-2-2.5-2h-3.1v4z" fill="#fff"/></svg><span>Wish me best Year</span></button>
+    <button class="gold" id="card" type="button">My New Year Card</button>
+    <button class="plain" id="share" type="button">Share This Message</button>
+    <p id="note" role="status"></p>
+        <div class="credit">
+      <p>Designed and developed by</p>
+      <p class="name">Rev. Don Victor, Ph.D.</p>
+      <p><b>&copy; 2027. All Rights Reserved.</b></p>
+      <p>No part of this app may be copied, cloned or reproduced without written permission.</p>
+    </div>
+  </div>
+</section>
+
+<script>
+'use strict';
+const TEXT = [
+[`As another chapter of my life's journey has come to a close, my heart is filled with thanksgiving. The year 2026 came with remarkable victories, unexpected disappointments, memorable encounters, difficult decisions and lessons that have deepened my understanding of life, relationships and ministry. Through every season, one truth remained unchanged: God's faithfulness never failed.`,
+`My testimony is profound: I saw the hand of the Lord in my life as never before, and I experienced His sustaining grace in the difficult moments. Indeed, “O give thanks unto the LORD; for he is good: for his mercy endureth for ever” (Psalm 107:1, KJV).`],
+[`To everyone who stood by me and was a blessing to me in 2026: Your kindness has left such impressions that words cannot fully express. Whether through your prayers, financial support, or simple acts of kindness such as checking in on me, you became instruments of God's goodness in my life. May heaven remember your labour of love and reward you accordingly in this new year.`],
+[`To those who were difficult at any point: Life has a way of revealing truths that comfort alone cannot teach. Some experiences challenged my expectations, tested my character and helped me understand people better. Nevertheless, I choose the freedom of forgiveness over the burden of resentment. I ask God to perfect His work in all our lives and grant us the wisdom to become better people. Even the experiences I would never have chosen have contributed to the person I am becoming. What Joseph declared in Genesis 50:20 remains a powerful reminder that God's purpose can prevail over human manipulations.`],
+[`To those who helped me stand firmly in ministry: I have seen different styles of leadership, commitment, loyalty and service. Through these encounters, I have learned lessons that no lecture hall could ever teach. Some experiences gave me good examples to follow, while others became important warnings for the future. Both have contributed to my growth, and I remain grateful for the wisdom gained along the way.`],
+[`To everyone who read and supported my books: Everyone who supported, shared or told someone else about my eBooks in 2026 contributed to something much bigger than just transactions. You helped spread the messages, teachings and convictions that I believe God has entrusted to me. My prayer is that these resources will continue to inspire faith, renew minds and produce lasting testimonies in the lives of all readers and users throughout 2027 and beyond.`],
+[`To everyone who made me feel valued: Your recognition and encouraging words meant a great deal to me. Sometimes, a simple act of honour becomes the strength someone needs to keep going when the work is hard. I pray that as your own moments of celebration arrive in this new year, God will position genuine hearts around you to rejoice in your progress.`],
+[`To my co-founder and covenant brother: When I faced some of the most difficult moments in ministry, you stood openly with me. You did not wait for things to get better before standing beside me. “A friend loveth at all times, and a brother is born for adversity” (Proverbs 17:17, KJV). You have been that brother. I may never be able to repay you, but I will never forget you. May the God who sees beyond people's praise continually uphold you, strengthen your household and ensure that you never lack reliable help when you need it.`],
+[`To my precious wife and children: Behind the demands of public ministry are sacrifices that only the family truly understands. You witnessed the hidden burdens, the tight seasons when money was uncertain, the long hours of work and the many commitments that come with the calling God has given me. You bore with me through the difficult days and gave me a home filled with love and understanding to return to. There were times I returned home with nothing, yet none of you showed any bitterness. You were simply joyous to see me return home safely and alive.`,
+`You have patiently made room for all the sides of my ministry, from travelling engagements to my academic research, writing and software development. Thank you for giving me the space to pursue these assignments while continuing to give me the warmth, understanding and companionship of family. Your sacrifices are precious to me, and I pray that 2027 and the years ahead will bring us greater joy, beautiful memories and abundant reasons to celebrate together.`],
+[`To our Winning Family Group: You are an important part of this journey. Beyond the activities, programmes and the things we are building together, I am grateful for the lives God has connected to this assignment. My desire is to see us grow in faith, maturity, purpose and genuine commitment to the Kingdom in this new year. May none of our efforts in Christ ever become fruitless (1 Corinthians 15:58).`],
+[`As we step into this new year, my prayer is that God's goodness will be seen more and more clearly in our lives. May 2027 bring renewed spiritual strength, meaningful opportunities and testimonies that will bring glory to God.`,
+`Whatever the previous years may have held, there is no need to worry. God has given us a new year and a fresh opportunity to walk with Him, fulfil purpose and make our lives count for eternity.`],
+[`HAPPY NEW YEAR. THIS IS OUR YEAR OF DIVINE DISTINCTION!`,
+`"Then shall ye return, and discern between the righteous and the wicked, between him that serveth God and him that serveth him not." Malachi 3:18 (KJV).`,
+`Welcome to 2027!`,
+`May we walk through it with faith, move under divine direction and crown every month with testimonies of God's goodness.`,
+`In the mighty name of JESUS CHRIST. Amen.`]];
+
+const CFG = { WHATSAPP: 'PASTE_YOUR_WHATSAPP_NUMBER' };
+const HEADS = ['Grace and Thanksgiving','To My Supporters','Through Difficult Seasons','Lessons in Ministry','To My Readers','To Those Who Honoured Me','To My Covenant Brother','To My Family','To Our Winning Family Group','My Prayer for Us','Our Declaration'];
+const $ = id => document.getElementById(id);
+const rnd = (a, b) => a + Math.random() * (b - a);
+const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* Fireworks, confetti and balloons */
+const cv = $('fx'), cx = cv.getContext('2d'), HUES = ['#ffd76a','#ff4d8d','#42e8ff','#7dff8a','#c58bff','#ff8a3d'];
+const pick = () => HUES[Math.floor(Math.random() * HUES.length)];
+let bits = [], partyUntil = Infinity, frame = 0;
+function size(){ cv.width = innerWidth; cv.height = innerHeight; }
+function boom(x, y){
+  const c = pick();
+  for(let i = 0; i < 38; i++){
+    const a = i / 38 * 6.283, s = rnd(1.5, 4.5);
+    bits.push({k:'s', x, y, c, vx:Math.cos(a) * s, vy:Math.sin(a) * s, life:rnd(40, 70)});
+  }
+}
+function confetti(n){
+  for(let i = 0; i < n; i++){
+    const left = i % 2;
+    bits.push({k:'c', x:left ? 0 : cv.width, y:cv.height * .75, c:pick(), vx:(left ? 1 : -1) * rnd(1, 7), vy:rnd(-13, -5), a:rnd(0, 6), life:150});
+  }
+}
+function loop(){
+  frame++;
+  cx.clearRect(0, 0, cv.width, cv.height);
+  if(Date.now() < partyUntil && bits.length < 350){
+    if(frame % 34 === 0) boom(rnd(40, cv.width - 40), rnd(60, cv.height * .45));
+    if(frame % 40 === 0) bits.push({k:'b', x:rnd(20, cv.width - 20), y:cv.height + 30, c:pick(), vy:rnd(-2.4, -1.2), life:900});
+    if(frame % 120 === 0) confetti(40);
+  }
+  bits = bits.filter(p => p.life-- > 0 && p.y > -80 && p.y < cv.height + 60);
+  for(const p of bits){
+    p.y += p.vy;
+    p.x += p.vx || Math.sin((frame + p.life) / 30) * .6;
+    cx.fillStyle = cx.strokeStyle = p.c;
+    cx.globalAlpha = p.k === 's' ? Math.min(1, p.life / 40) : .92;
+    if(p.k === 's'){ p.vy += .04; p.vx *= .97; cx.beginPath(); cx.arc(p.x, p.y, 2.4, 0, 6.283); cx.fill(); }
+    else if(p.k === 'c'){ p.vy = Math.min(p.vy + .25, 2.5); p.vx *= .96; p.a += .2; cx.fillRect(p.x, p.y, 9, 14 * Math.abs(Math.sin(p.a)) + 2); }
+    else{
+      cx.beginPath(); cx.ellipse(p.x, p.y, 17, 22, 0, 0, 6.283); cx.fill();
+      cx.beginPath(); cx.moveTo(p.x, p.y + 22); cx.quadraticCurveTo(p.x - 10, p.y + 40, p.x, p.y + 60); cx.stroke();
+    }
+  }
+  cx.globalAlpha = 1;
+  requestAnimationFrame(loop);
+}
+
+/* Chapters open one after another as the reader scrolls */
+let shown = 0, last = 0;
+function add(){
+  const i = shown++, card = document.createElement('article');
+  card.className = 'ch';
+  const tag = document.createElement('small');
+  tag.textContent = (i + 1) + ' of ' + TEXT.length;
+  const head = document.createElement('h2');
+  head.textContent = HEADS[i];
+  card.append(tag, head);
+  TEXT[i].forEach(t => {
+    const p = document.createElement('p');
+    p.textContent = t;
+    if(i === TEXT.length - 1) p.className = 'mid';
+    card.append(p);
+  });
+  if(i === TEXT.length - 1) card.insertAdjacentHTML('beforeend', '<p class="name">Rev. Don Victor, Ph.D.</p><p class="mid">Prophet of God | Trainer | Researcher | Christian Educator | Software Architect</p>');
+  $('chapters').append(card);
+  $('prog').style.width = shown / TEXT.length * 100 + '%';
+  if(i) confetti(20);
+  if(shown === TEXT.length){
+    $('cue').style.display = 'none';
+    $('end').style.display = 'flex';
+    partyUntil = Date.now() + 15000;
+  }
+}
+addEventListener('scroll', () => {
+  if($('reader').style.display !== 'block' || shown >= TEXT.length || Date.now() - last < 900) return;
+  if($('chapters').lastElementChild.getBoundingClientRect().bottom < innerHeight + 60){ last = Date.now(); add(); }
+}, {passive:true});
+
+/* Well known hymns (traditional tunes): key, beats per minute,
+   chords as degree:beats, then melody as degree:beats (8 = high do) */
+const TUNES = [
+  /* Amazing Grace */
+  [-5, 90, '0:1 1:3 1:3 4:3 1:3 1:3 1:3 5:3 5:3 1:3 1:3 4:3 1:3 1:3 5:3 1:3',
+   '5:1 8:2 10:.5 8:.5 10:2 9:1 8:2 6:1 5:2 5:1 8:2 10:.5 8:.5 10:2 9:1 12:3 12:2 10:1 12:1.5 10:.5 12:.5 10:.5 8:2 5:1 6:1.5 8:.5 8:.5 6:.5 5:2 5:1 8:2 10:.5 8:.5 10:2 9:1 8:3'],
+  /* Joyful, Joyful, We Adore Thee */
+  [-7, 112, '1:4 5:4 1:4 5:4 1:4 5:4 1:4 5:2 1:2 5:4 5:2 1:2 5:2 1:2 1:1 2:1 5:2 1:4 5:4 1:4 5:2 1:2',
+   '10:1 10:1 11:1 12:1 12:1 11:1 10:1 9:1 8:1 8:1 9:1 10:1 10:1.5 9:.5 9:2 10:1 10:1 11:1 12:1 12:1 11:1 10:1 9:1 8:1 8:1 9:1 10:1 9:1.5 8:.5 8:2 9:1 9:1 10:1 8:1 9:1 10:.5 11:.5 10:1 8:1 9:1 10:.5 11:.5 10:1 9:1 8:1 9:1 5:2 10:1 10:1 11:1 12:1 12:1 11:1 10:1 9:1 8:1 8:1 9:1 10:1 9:1.5 8:.5 8:2'],
+  /* Jesus Loves Me */
+  [-5, 96, '1:8 4:4 1:4 1:8 4:2 1:2 5:2 1:2',
+   '12:1 10:1 10:1 9:1 10:1 12:1 12:2 13:1 13:1 15:1 13:1 13:2 12:2 12:1 10:1 10:1 9:1 10:1 12:1 12:2 13:1 13:1 12:1 8:1 10:1 9:1 8:2']
+];
+const SCALE = [0, 2, 4, 5, 7, 9, 11];
+const SONG = [];
+let ROUND = 0;
+const pairs = t => t.split(' ').map(n => n.split(':').map(Number));
+for(const [key, bpm, chords, tune] of TUNES){
+  const beat = 60 / bpm;
+  const hz = d => 261.63 * Math.pow(2, (key + SCALE[(d - 1) % 7] + 12 * Math.floor((d - 1) / 7)) / 12);
+  for(let pass = 0; pass < 2; pass++){
+    let t = ROUND;
+    for(const [d, b] of pairs(tune)){
+      SONG.push([t, hz(d), b * beat, .5, 'lead']);
+      if(pass) SONG.push([t, hz(d) * 2, b * beat, .12, 'lead']);
+      t += b * beat;
+    }
+    let c = ROUND;
+    for(const [r, b] of pairs(chords)){
+      if(r){
+        [r, r + 2, r + 4].forEach(d => SONG.push([c, hz(d), b * beat, .09, 'pad']));
+        SONG.push([c, hz(r) / 2, b * beat, .2, 'pad']);
+        if(pass) for(let x = 0; x < b; x += 2) SONG.push([c + x * beat, 90, .18, .6, 'kick']);
+      }
+      c += b * beat;
+    }
+    ROUND = t;
+  }
+}
+SONG.sort((a, b) => a[0] - b[0]);
+
+let audio, out, waves, next = 0, origin = 0, muted = false;
+function play([at, f, len, vol, voice]){
+  const t = origin + at, o = audio.createOscillator(), g = audio.createGain();
+  if(voice === 'kick'){ o.frequency.setValueAtTime(150, t); o.frequency.exponentialRampToValueAtTime(45, t + len); }
+  else{ o.setPeriodicWave(waves[voice]); o.frequency.value = f; }
+  g.gain.setValueAtTime(.0001, t);
+  g.gain.exponentialRampToValueAtTime(vol, t + (voice === 'pad' ? .3 : .02));
+  g.gain.exponentialRampToValueAtTime(.0001, t + len + (voice === 'lead' ? .25 : 0));
+  o.connect(g).connect(out);
+  o.start(t);
+  o.stop(t + len + .3);
+}
+function schedule(){
+  if(!audio) return;
+  while(origin + SONG[next][0] < audio.currentTime + 1.5){
+    play(SONG[next]);
+    if(++next === SONG.length){ next = 0; origin += ROUND; }
+  }
+}
+function music(){
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if(!AC || muted) return;
+  if(!audio){
+    audio = new AC();
+    const wave = h => audio.createPeriodicWave(new Float32Array(h.length), new Float32Array(h));
+    waves = {lead:wave([0,1,.45,.25,.12]), pad:wave([0,1,.3,.1])};
+    out = audio.createDynamicsCompressor();
+    out.connect(audio.destination);
+    origin = audio.currentTime + .1;
+    setInterval(schedule, 250);
+  }
+  audio.resume();
+  schedule();
+}
+
+/* Arrows move one card at a time; swiping still works */
+const cards = () => [...$('chapters').children];
+const go = top => scrollTo({top, behavior:'smooth'});
+$('down').onclick = () => {
+  let el = cards().find(c => c.offsetTop - 80 > scrollY + 5);
+  if(!el && shown < TEXT.length){ last = Date.now(); add(); el = $('chapters').lastElementChild; }
+  go((el || $('end')).offsetTop - 80);
+};
+$('up').onclick = () => {
+  const el = cards().reverse().find(c => c.offsetTop - 80 < scrollY - 5);
+  go(el ? el.offsetTop - 80 : 0);
+};
+
+function view(reading){
+  $('cover').style.display = reading ? 'none' : 'flex';
+  $('reader').style.display = reading ? 'block' : 'none';
+  scrollTo(0, 0);
+  if(reading) bits = [];
+  partyUntil = reading ? (shown === TEXT.length ? Date.now() + 8000 : 0) : Infinity;
+  if(reading){ if(!shown) add(); music(); }
+  else if(audio) audio.suspend();
+}
+$('openBtn').onclick = () => { history.pushState({read:1}, ''); view(true); confetti(160); };
+$('back').onclick = () => history.back();
+onpopstate = () => view(Boolean(history.state && history.state.read));
+$('sound').onclick = () => {
+  muted = !muted;
+  $('slash').style.display = muted ? '' : 'none';
+  $('sound').setAttribute('aria-label', muted ? 'Turn music on' : 'Turn music off');
+  if(muted){ if(audio) audio.suspend(); } else music();
+};
+document.addEventListener('visibilitychange', () => {
+  if(!audio) return;
+  if(document.hidden) audio.suspend();
+  else if(!muted && $('reader').style.display === 'block') audio.resume();
+});
+$('share').onclick = async () => {
+  const data = {title:'Happy New Year 2027', text:'Happy New Year 2027 from Rev. Don Victor, Ph.D.', url:location.href.split('#')[0]};
+  if(navigator.share){
+    try{ await navigator.share(data); return; }catch(e){ if(e.name === 'AbortError') return; }
+  }
+  open('https://wa.me/?text=' + encodeURIComponent(data.text + ' ' + data.url), '_blank', 'noopener');
+};
+/* Dear name from the link: newyear.html#to=Mary */
+function greet(){
+  const to = (new URLSearchParams(location.hash.slice(1)).get('to') || '').trim().slice(0, 30);
+  document.querySelectorAll('.dear').forEach(p => p.textContent = to ? 'Dear ' + to : '');
+}
+addEventListener('hashchange', greet);
+greet();
+
+$('amen').onclick = () => {
+  const n = /^\d+$/.test(CFG.WHATSAPP) ? CFG.WHATSAPP : '';
+  open('https://wa.me/' + n + '?text=' + encodeURIComponent('Amen! Happy New Year. I received your New Year message.'), '_blank', 'noopener');
+};
+
+/* Blessing card for WhatsApp Status, drawn on the phone */
+function photo(){
+  return new Promise(done => {
+    const i = new Image();
+    i.crossOrigin = 'anonymous';
+    i.onload = () => done(i);
+    i.onerror = () => done(null);
+    i.src = document.querySelector('.face img').getAttribute('src');
+  });
+}
+let blessing;
+async function makeCard(){
+  const img = await photo(), c = document.createElement('canvas'), g = c.getContext('2d');
+  c.width = 1080; c.height = 1920;
+  g.fillStyle = '#0b0b2b'; g.fillRect(0, 0, 1080, 1920);
+  for(let i = 0; i < 160; i++){ g.fillStyle = pick(); g.fillRect(rnd(0, 1080), rnd(0, 1920), 10, 16); }
+  g.fillStyle = '#14143f'; g.fillRect(50, 60, 980, 1800);
+  g.strokeStyle = '#ffd76a'; g.lineWidth = 18;
+  g.beginPath(); g.arc(540, 480, 310, 0, 6.283); g.stroke();
+  if(img){
+    const m = Math.min(img.width, img.height);
+    g.save(); g.beginPath(); g.arc(540, 480, 292, 0, 6.283); g.clip();
+    g.drawImage(img, (img.width - m) / 2, (img.height - m) / 2, m, m, 248, 188, 584, 584);
+    g.restore();
+  }
+  g.textAlign = 'center';
+  [['HAPPY NEW YEAR', 940, 92, '#ffd76a'], ['2027', 1090, 140, '#fff'], ['THIS IS OUR YEAR OF', 1260, 60, '#fff'], ['DIVINE DISTINCTION!', 1350, 66, '#ffd76a'], ['In the mighty name of', 1500, 48, '#fff'], ['JESUS CHRIST. Amen.', 1570, 52, '#fff'], ['Rev. Don Victor, Ph.D.', 1730, 56, '#ffd76a'], ['\u00a9 2027. All Rights Reserved.', 1810, 38, '#fff']]
+    .forEach(([t, y, px, col]) => { g.fillStyle = col; g.font = 'bold ' + px + 'px Georgia, serif'; g.fillText(t, 540, y, 920); });
+  return new Promise(done => c.toBlob(b => done(b && new File([b], 'blessing-2027.jpg', {type:'image/jpeg'})), 'image/jpeg', .9));
+}
+$('card').onclick = async () => {
+  $('note').textContent = 'Preparing your card...';
+  blessing = blessing || await makeCard();
+  if(!blessing){ $('note').textContent = 'The card could not be made on this phone.'; return; }
+  if(navigator.canShare && navigator.canShare({files:[blessing]})){
+    try{ await navigator.share({files:[blessing]}); $('note').textContent = ''; return; }
+    catch(e){ if(e.name === 'AbortError'){ $('note').textContent = ''; return; } }
+  }
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blessing);
+  a.download = blessing.name;
+  a.click();
+  $('note').textContent = 'Your card has been saved.';
+};
+['contextmenu', 'copy', 'dragstart'].forEach(t => document.addEventListener(t, e => e.preventDefault()));
+addEventListener('resize', size);
+size();
+if(!calm) loop();
+if(history.state && history.state.read) view(true);
+</script>
+</body>
+</html>
