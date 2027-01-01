@@ -10,7 +10,7 @@
 <meta property="og:title" content="Happy New Year 2027 from Rev. Don Victor, Ph.D.">
 <meta property="og:description" content="My testimony of grace, growth and gratitude. Tap to read.">
 <!-- SWAP: your hosted photo link for the WhatsApp and Facebook preview -->
-<meta property="og:image" content="PASTE_OG_IMAGE_URL_HERE">
+<meta property="og:image" content="https://app.donvictorministry.org.ng/New-year/happy-og.png">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:100dvw;overflow-x:hidden;background:#0b0b2b}
@@ -73,8 +73,7 @@ h1{font:700 30px/1.35 Georgia,serif;color:#ffd76a;padding:26px 16px 6px}
   <div class="stage">
     <div class="rays"></div>
     <svg class="gear" viewBox="0 0 236 236" fill="none" stroke="#ffd76a" aria-hidden="true"><circle cx="118" cy="118" r="106" stroke-width="16" stroke-dasharray="14 13.75"/><circle cx="118" cy="118" r="96" stroke-width="10"/></svg>
-    <!-- SWAP: paste your hosted photo link here (only here) -->
-        <div class="face"><img src="PASTE_PHOTO_URL_HERE" alt="Rev. Don Victor, Ph.D."></div>
+        <div class="face"><img src="https://app.donvictorministry.org.ng/New-year/dr-photo.png" alt="Rev. Don Victor, Ph.D."></div>
   </div>
   <p class="name">Rev. Don Victor, Ph.D.</p>
   <p class="dear"></p>
@@ -130,7 +129,7 @@ const TEXT = [
 `May we walk through it with faith, move under divine direction and crown every month with testimonies of God's goodness.`,
 `In the mighty name of JESUS CHRIST. Amen.`]];
 
-const CFG = { WHATSAPP: 'PASTE_YOUR_WHATSAPP_NUMBER' };
+const CFG = { WHATSAPP: '2347035794649' };
 const HEADS = ['Grace and Thanksgiving','To My Supporters','Through Difficult Seasons','Lessons in Ministry','To My Readers','To Those Who Honoured Me','To My Covenant Brother','To My Family','To Our Winning Family Group','My Prayer for Us','Our Declaration'];
 const $ = id => document.getElementById(id);
 const rnd = (a, b) => a + Math.random() * (b - a);
@@ -337,9 +336,13 @@ function greet(){
 addEventListener('hashchange', greet);
 greet();
 
-$('amen').onclick = () => {
-  const n = /^\d+$/.test(CFG.WHATSAPP) ? CFG.WHATSAPP : '';
-  open('https://wa.me/' + n + '?text=' + encodeURIComponent('Amen! Happy New Year. I received your New Year message.'), '_blank', 'noopener');
+$('amen').onclick = async () => {
+  const text = 'Amen! Happy New Year. I received your New Year message.';
+  if(navigator.share){
+    try{ await navigator.share({text}); return; }
+    catch(e){ if(e.name === 'AbortError') return; }
+  }
+  open('https://wa.me/?text=' + encodeURIComponent(text), '_blank', 'noopener');
 };
 
 /* Blessing card for WhatsApp Status, drawn on the phone */
